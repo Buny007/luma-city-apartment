@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://luma-city-apartment-bremen-privat.aquacream.chatgpt.site",
+      "permanent": false
+    }
+  ]
+}
